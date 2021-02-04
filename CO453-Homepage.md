@@ -1,8 +1,8 @@
 # Wiki Home Page: Daniils Pucko ID: 22020755
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BSc (Hons) Cyber Security
-A paragraph of your interests in computing and why you enrolled in your course
-## CO453 Lesson : Thursday 10:00 Nick
+Enrolled on this course, because I am really into cybersecurity and hacking.
+## CO453 Lesson: Thursday 10:00 Nick
 ## Course Work Assessment Part A
 1. [App01: Distance Converter]()   
 2. [App02: BMI Calculator]()   
