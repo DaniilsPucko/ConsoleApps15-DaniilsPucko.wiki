@@ -28,19 +28,28 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Diagrams/App04_Classes.cd)
 ## Testing (18 marks)
-1. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB1.JPG">
-2. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB2.JPG">
-3. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB3.JPG">
-4. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB4.JPG">
-5. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB5.JPG">
-6. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB6.JPG">
-7. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_1.JPG">
-<img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_2.JPG">
-8. <img src ="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB8.JPG">
+1. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB1.JPG
+2. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB2.JPG
+3. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB3.JPG
+4. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB4.JPG
+5. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB5.JPG
+6. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB6.JPG
+7_1. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_1.JPG
+7_2. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_2.JPG
+8. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB8.JPG
+
+
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Message Post | Message post| Added message post| Added message post| ok |
+| 01 | Add Message Post | Message post  | Added message post| Added message post| ok |
+| 02 | Add Photo Post   | Photo Post    | Added photo post  | Added photo post  | ok |
+| 03 | Display all posts| Display choice| Displays all posts| Displays all posts| ok |
+| 04 | Display by time  | Displays by time | Displays all posts by time | Displays all posts by time| ok |
+| 05 | Display by author| Author name   | Displays all post of the author | Displays all post of the author | ok |
+| 06 | Remove post      | Remove post 3 | Removes post number 3| Removes post number 3 | ok |
+| 07 | Add comment      | Add comment to post 1| Comment added| Comment added |  ok  |
+| 08 | Like post        | Like post number 1 | Post liked | Post liked | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - Web user interface - for user convenience.
