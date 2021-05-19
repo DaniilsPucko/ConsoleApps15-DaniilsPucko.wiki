@@ -33,9 +33,9 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Web user interface - for user convenience.
+2. Extension - Database - to save all the posts even after shutting down the program.
+3. Limitation - No database - all posts are lost after shutting down the program.
+4. Improvement + Extension - Host - if web user interface already added, so the program is never being shut down.
+5. Extension - Dislike the post - show likes and dislikes separately not in form of one counter.
 
