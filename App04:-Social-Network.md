@@ -34,8 +34,8 @@ The user can:-
 4. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB4.JPG
 5. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB5.JPG
 6. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB6.JPG
-7_1. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_1.JPG
-7_2. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_2.JPG
+7.1. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_1.JPG
+7.2. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_2.JPG
 8. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB8.JPG
 
 
