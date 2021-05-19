@@ -30,7 +30,9 @@ The user can:-
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
-*NONE*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add Message Post | Message post| Added message post| Added message post| ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - Web user interface - for user convenience.
