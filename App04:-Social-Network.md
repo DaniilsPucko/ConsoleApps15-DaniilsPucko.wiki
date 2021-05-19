@@ -28,7 +28,15 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Diagrams/App04_Classes.cd)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+1. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB1.JPG
+2. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB2.JPG
+3. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB3.JPG
+4. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB4.JPG
+5. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB5.JPG
+6. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB6.JPG
+7. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_1.JPG
+https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB7_2.JPG
+8. https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/tree/master/ConsoleAppProject/Images/App04_BB8.JPG
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
