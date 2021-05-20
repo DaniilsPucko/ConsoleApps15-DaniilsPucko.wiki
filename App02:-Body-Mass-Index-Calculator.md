@@ -31,12 +31,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
 <img src="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/blob/master/ConsoleAppProject/Images/App02_ClassDiagram.PNG">
+##
 ## Testing
 ### Console Screen Shots (12 Marks)
 1. Starting the Application
 2. Inputting values
 3. Outputting results
-4. Displaying a message to BAME groups    
+4. Displaying a message to BAME groups  
+##
+##  
 <img src="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/blob/master/ConsoleAppProject/Images/App02_Application.PNG">
 <img src="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/blob/master/ConsoleAppProject/Images/App02_Application2.PNG">
 <img src="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/blob/master/ConsoleAppProject/Images/App02_Application3.PNG">
