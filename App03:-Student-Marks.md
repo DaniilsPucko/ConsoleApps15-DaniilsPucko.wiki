@@ -31,12 +31,25 @@ The first version of this application will allow a tutor to enter a single mark 
 <img src="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/blob/master/ConsoleAppProject/Images/App03_PrintMarks.PNG">
 <img src="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/blob/master/ConsoleAppProject/Images/App03_CalculateGrades.PNG">
 
-### Results of Unit Testing (44 Marks)
-*Unit testing screen shot to be inserted by the student*
+### BlackBox Testing
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 1 | First Class max | Daniel Mark = 100 | Grade = A, First Class | Grade = A, First Class | ok |
+| 2 | First Class min | Daniel Mark = 70  | Grade = A, First Class | Grade = A, First Class | ok |
+| 3 | Upper Second class max| Daniel Mark = 69| Grade = B, Upper second class | Grade = B, Upper second class | ok |
+| 4 | Upper Second class min | Daniel Mark = 60| Grade = B, Upper second class | Grade = B, Upper second class | ok |
+| 5 | Lower Second class max| Daniel Mark = 59| Grade = C, Lower Second class | Grade = C, Lower Second class | ok |
+| 6 | Lower Second class min | Daniel Mark = 50| Grade = C, Lower Second class | Grade = C, Lower Second class | ok |
+| 7 | Third Class max| Daniel Mark = 49  | Grade = D, Third Class | Grade = D, Third Class | ok |
+| 8 | Third Class min | Daniel Mark = 40  | Grade = D, Third Class | Grade = D, Third Class | ok |
+| 9 | Fail max| Daniel Mark = 39 | Grade = F, Fail | Grade = F, Fail | ok |
+| 10 | Fail min | Daniel Mark = 0  | Grade = F, Fail | Grade = F, Fail | ok |
+
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension - add web user interface
+2. Extension - add database - save data about students.
+3. Limitation - console user interface.
+4. Extension - add functionality - example: marks for particular modules or subjects.
+5. Extension - divide groups of students for user convienience
