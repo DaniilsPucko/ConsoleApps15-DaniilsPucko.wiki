@@ -23,6 +23,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ### UML: Class Diagram (16 Marks)
 <img src="https://github.com/DaniilsPucko/ConsoleApps15-DaniilsPucko/blob/master/ConsoleAppProject/Images/App03_ClassDiagram.PNG">
+
 ## Testing
 ### Example Screen Shots (36 Marks)
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
