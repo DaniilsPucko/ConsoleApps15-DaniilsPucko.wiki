@@ -49,9 +49,35 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
-## Evaluation (20 Marks)
+*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Underweight max test(metric)| Height = 157,4; Weight = 45,5| You are underweight| You are underweight (BMI = 18)| ok | 
+| 02 | Underweight max test (imperial)| Height = 5,2; Weight = 100| You are underweight| You are underweight (BMI = 18)| ok | 
+| 03 | Underweight min test(metric)| Height = 193; Weight = 45,5| You are underweight| You are underweight (BMI = 12)| ok | 
+| 04 | Underweight min test(imperial)| Height = 6,4; Weight = 100| You are underweight | You are underweight (BMI = 12)| ok | 
+| 05 | Healthy min test(metric)| Height = 152,4; Weight = 45,5| Your weight status is normal| Your weight status is normal (BMI = 19)| ok | 
+| 06 | Healthy min test(imperial)| Height = 5,0; Weight = 100| Your weight status is normal| Your weight status is normal (BMI = 19)| ok | 
+| 07 | Healthy max test (metric)| Height = 193; Weight = 90,9| Your weight status is normal| Your weight status is normal (BMI = 24)| ok | 
+| 08 | Healthy max test (imperial)| Height = 6,4; Weight = 200| Your weight status is normal| Your weight status is normal (BMI = 24)| ok | 
+| 09 | Overweight min test(metric)| Height = 152,4; Weight = 59,1| Yoo are overweight| Yoo are overweight (BMI = 25)| ok | 
+| 10 | Overweight min test(imperial)| Height = 5,0; Weight = 130;| Yoo are overweight| Yoo are overweight (BMI = 25)| ok | 
+| 11 | Overweight max test(metric)| Height = 182,8; Weight = 97,7;| Yoo are overweight| Yoo are overweight (BMI = 29)| ok | 
+| 12 | Overweight max test(imperial)| Height = 6,0; Weight = 215;| Yoo are overweight| Yoo are overweight (BMI = 29)| ok | 
+| 13 | Obese Class 1 min test(metric)| Height = 152,4; Weight = 70,5 ;| Your weight status is Obese Class 1| Your weight status is Obese Class 1 (BMI = 30)| ok | 
+| 14 | Obese Class 1 min test(imperial)| Height = 5,0; Weight = 155;| Your weight status is Obese Class 1| Your weight status is Obese Class 1 (BMI = 30)| ok | 
+| 15 | Obese Class 1 max test(metric)| Height = 152,4; Weight = 79,5;| Your weight status is Obese Class 1| Your weight status is Obese Class 1 (BMI = 34)| ok | 
+| 16 | Obese Class 1 max test(imperial)| Height = 5,0; Weight = 175;| Your weight status is Obese Class 1| Your weight status is Obese Class 1 (BMI = 34)| ok | 
+| 17 | Obese Class 2 min test(metric)| Height = 152,4; Weight = 81,8;| Your weight status is Obese Class 2| Your weight status is Obese Class 2 (BMI = 35)| ok | 
+| 18 | Obese Class 2 min test(imperial)| Height = 5,0; Weight = 180;| Your weight status is Obese Class 2| Your weight status is Obese Class 2 (BMI = 35)| ok | 
+| 19 | Obese Class 2 max test(metric)| Height = 152,4; Weight = 90,9;| Your weight status is Obese Class 2| Your weight status is Obese Class 2 (BMI = 39)| ok | 
+| 20 | Obese Class 2 max test(imperial)| Height = 5,0; Weight = 200;| Your weight status is Obese Class 2| Your weight status is Obese Class 2 (BMI = 39) | ok | 
+| 21 | Obese Class 3 min test(metric)| Height = 152,4; Weight = 93,2;| Your weight status is Obese Class 3| Your weight status is Obese Class 3 (BMI = 40)| ok | 
+| 22 | Obese Class 3 min test(imperial)| Height = 5,0; Weight = 205;| Your weight status is Obese Class 3| Your weight status is Obese Class 3 (BMI = 40)| ok | 
+| 23 | Obese Class 3 max test(metric)| Height = 152,4; Weight = 97,7;| Your weight status is Obese Class 3| Your weight status is Obese Class 3 (BMI = 42)| ok | 
+| 24 | Obese Class 3 max test(imperial)| Height = 5,0; Weight = 215;| Your weight status is Obese Class 3| Your weight status is Obese Class 3 (BMI = 42)| ok | 
+    
+*## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
